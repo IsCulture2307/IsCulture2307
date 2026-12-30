@@ -1,6 +1,10 @@
 ## ⏱ Coding Time
 
 <!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-906%20hrs%2028%20mins-blue?style=flat)
+
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-168%20hrs%2022%20mins-blue?style=flat)
+
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 **🐱 My GitHub Data** 
@@ -18,20 +22,20 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                542 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.60 % 
-🌆 Daytime                1551 commits        ██████████░░░░░░░░░░░░░░░   41.78 % 
-🌃 Evening                1484 commits        ██████████░░░░░░░░░░░░░░░   39.98 % 
-🌙 Night                  135 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.64 % 
+🌞 Morning                542 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.59 % 
+🌆 Daytime                1552 commits        ██████████░░░░░░░░░░░░░░░   41.79 % 
+🌃 Evening                1485 commits        ██████████░░░░░░░░░░░░░░░   39.98 % 
+🌙 Night                  135 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   522 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.06 % 
-Tuesday                  610 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.43 % 
-Wednesday                572 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.41 % 
+Monday                   522 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.05 % 
+Tuesday                  610 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.42 % 
+Wednesday                574 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.46 % 
 Thursday                 499 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.44 % 
-Friday                   664 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.89 % 
-Saturday                 572 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.41 % 
+Friday                   664 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.88 % 
+Saturday                 572 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.40 % 
 Sunday                   273 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.35 % 
 ```
 
@@ -107,7 +111,7 @@ Vue                      1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/IsCulture2307/IsCulture2307/main/assets/bar_graph.png)
 
 
- Last Updated on 30/12/2026 04:22:17 UTC
+ Last Updated on 30/12/2026 13:25:01 UTC
 <!--END_SECTION:waka-->
 
 
