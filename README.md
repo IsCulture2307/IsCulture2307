@@ -46,52 +46,52 @@ Sunday                   273 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   28 hrs 8 mins       ████████████████░░░░░░░░░   63.22 % 
-Other                    8 hrs 29 mins       █████░░░░░░░░░░░░░░░░░░░░   19.07 % 
-Jupyter                  5 hrs 4 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.42 % 
-textmate                 58 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.18 % 
-Kotlin                   51 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 % 
+Python                   29 hrs 15 mins      █████████████████░░░░░░░░   66.83 % 
+Other                    8 hrs 33 mins       █████░░░░░░░░░░░░░░░░░░░░   19.56 % 
+Jupyter                  3 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.99 % 
+textmate                 58 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.22 % 
+Kotlin                   51 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.95 % 
 
 🔥 Editors: 
-PyCharm                  35 hrs 5 mins       ████████████████████░░░░░   78.81 % 
-VS Code                  8 hrs 34 mins       █████░░░░░░░░░░░░░░░░░░░░   19.27 % 
-Android Studio           38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
+PyCharm                  34 hrs 16 mins      ████████████████████░░░░░   78.29 % 
+VS Code                  8 hrs 39 mins       █████░░░░░░░░░░░░░░░░░░░░   19.76 % 
+Android Studio           38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.46 % 
 Codex Vscode             11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
 GoLand                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 🐱‍💻 Projects: 
-crawler-server           22 hrs 54 mins      █████████████░░░░░░░░░░░░   51.45 % 
-Unknown Project          8 hrs 26 mins       █████░░░░░░░░░░░░░░░░░░░░   18.97 % 
-wallet-auth-tool         5 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.41 % 
-reverse-research         5 hrs 5 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.44 % 
-auto-activate-otp        1 hr 32 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.47 % 
+crawler-server           25 hrs 6 mins       ██████████████░░░░░░░░░░░   57.35 % 
+Unknown Project          8 hrs 31 mins       █████░░░░░░░░░░░░░░░░░░░░   19.46 % 
+wallet-auth-tool         4 hrs 33 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.41 % 
+reverse-research         3 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.95 % 
+auto-activate-otp        1 hr 32 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 % 
 
 💻 Operating System: 
-Windows                  44 hrs 30 mins      █████████████████████████   100.00 % 
+Windows                  43 hrs 47 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 41 mins (6.06%)
+⏱ AI Coding Time: 2 hrs 42 mins (6.18%)
 
-✍️ 1,215 lines written by AI, 13,805 lines written by hand (8.09% AI-written)
+✍️ 1,214 lines written by AI, 13,939 lines written by hand (8.01% AI-written)
 
-🔤 3,931,614 Input Tokens, 167,232 Output Tokens
+🔤 3,295,048 Input Tokens, 163,484 Output Tokens
 
-💵 $61.83 Estimated AI Cost This Week
+💵 $60.03 Estimated AI Cost This Week
 
-🧠 9 AI Sessions, 43 AI Prompts
+🧠 10 AI Sessions, 44 AI Prompts
 
-DeepSeek                 1,169 lines         ████████████████████████░   95.12 % 
-GPT                      60 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   04.88 % 
+DeepSeek                 1,169 lines         ████████████████████████░   95.20 % 
+GPT                      59 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
 K                        0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 8.09% of written lines came from AI
-📄 Detailed Prompter — average 1,028 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🔍 Hands-On Reviewer — 92.69% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 8.01% of written lines came from AI
+📄 Detailed Prompter — average 1,030 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🔍 Hands-On Reviewer — 94.72% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -111,7 +111,7 @@ Vue                      1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/IsCulture2307/IsCulture2307/main/assets/bar_graph.png)
 
 
- Last Updated on 30/12/2026 13:25:01 UTC
+ Last Updated on 30/12/2026 23:06:22 UTC
 <!--END_SECTION:waka-->
 
 
