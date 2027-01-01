@@ -23,20 +23,20 @@
 
 ```text
 🌞 Morning                543 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.53 % 
-🌆 Daytime                1559 commits        ██████████░░░░░░░░░░░░░░░   41.73 % 
-🌃 Evening                1499 commits        ██████████░░░░░░░░░░░░░░░   40.12 % 
-🌙 Night                  135 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
+🌆 Daytime                1559 commits        ██████████░░░░░░░░░░░░░░░   41.71 % 
+🌃 Evening                1500 commits        ██████████░░░░░░░░░░░░░░░   40.13 % 
+🌙 Night                  136 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.64 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   522 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.97 % 
-Tuesday                  610 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.33 % 
+Monday                   522 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.96 % 
+Tuesday                  610 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.32 % 
 Wednesday                574 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.36 % 
-Thursday                 508 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.60 % 
-Friday                   677 commits         █████░░░░░░░░░░░░░░░░░░░░   18.12 % 
-Saturday                 572 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.31 % 
-Sunday                   273 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.31 % 
+Thursday                 508 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.59 % 
+Friday                   678 commits         █████░░░░░░░░░░░░░░░░░░░░   18.14 % 
+Saturday                 573 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.33 % 
+Sunday                   273 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.30 % 
 ```
 
 
@@ -46,51 +46,48 @@ Sunday                   273 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   28 hrs 40 mins      ████████████████░░░░░░░░░   65.73 % 
-Other                    8 hrs 35 mins       █████░░░░░░░░░░░░░░░░░░░░   19.69 % 
-Jupyter                  4 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.72 % 
-textmate                 47 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
-INI                      26 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.03 % 
+Python                   31 hrs 35 mins      █████████████████░░░░░░░░   66.81 % 
+Other                    8 hrs 54 mins       █████░░░░░░░░░░░░░░░░░░░░   18.85 % 
+Jupyter                  5 hrs 11 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.97 % 
+INI                      35 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
+textmate                 35 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
 
 🔥 Editors: 
-PyCharm                  34 hrs 19 mins      ████████████████████░░░░░   78.68 % 
-VS Code                  9 hrs 7 mins        █████░░░░░░░░░░░░░░░░░░░░   20.93 % 
-Codex Vscode             8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
-GoLand                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
-Android Studio           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+PyCharm                  37 hrs 30 mins      ████████████████████░░░░░   79.33 % 
+VS Code                  9 hrs 26 mins       █████░░░░░░░░░░░░░░░░░░░░   19.97 % 
+Codex Vscode             19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 % 
 
 🐱‍💻 Projects: 
-crawler-server           24 hrs 7 mins       ██████████████░░░░░░░░░░░   55.30 % 
-Unknown Project          8 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   20.20 % 
-reverse-research         4 hrs 39 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.69 % 
-wallet-auth-tool         4 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.47 % 
-crawler-api              35 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.37 % 
+crawler-server           25 hrs 56 mins      ██████████████░░░░░░░░░░░   54.86 % 
+Unknown Project          9 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░   19.32 % 
+reverse-research         5 hrs 10 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.94 % 
+wallet-auth-tool         3 hrs 47 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.02 % 
+crawler-api              2 hrs 40 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.64 % 
 
 💻 Operating System: 
-Windows                  43 hrs 37 mins      █████████████████████████   100.00 % 
+Windows                  47 hrs 16 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 43 mins (3.94%)
+⏱ AI Coding Time: 3 hrs 13 mins (6.82%)
 
-✍️ 1,085 lines written by AI, 12,234 lines written by hand (8.15% AI-written)
+✍️ 357 lines written by AI, 7,405 lines written by hand (4.6% AI-written)
 
-🔤 1,593,301 Input Tokens, 107,425 Output Tokens
+🔤 1,038,173 Input Tokens, 90,650 Output Tokens
 
-💵 $37.90 Estimated AI Cost This Week
+💵 $7.46 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 53 AI Prompts
+🧠 13 AI Sessions, 92 AI Prompts
 
-DeepSeek                 982 lines           ██████████████████████░░░   86.22 % 
-GPT                      157 lines           ███░░░░░░░░░░░░░░░░░░░░░░   13.78 % 
+GPT                      420 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 8.15% of written lines came from AI
-📝 Concise Prompter — average 381 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🔍 Hands-On Reviewer — 94.38% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 4.6% of written lines came from AI
+📝 Concise Prompter — average 243 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🔍 Hands-On Reviewer — 97.28% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -110,7 +107,7 @@ Vue                      1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/IsCulture2307/IsCulture2307/main/assets/bar_graph.png)
 
 
- Last Updated on 01/01/2027 14:11:01 UTC
+ Last Updated on 01/01/2027 23:01:09 UTC
 <!--END_SECTION:waka-->
 
 
